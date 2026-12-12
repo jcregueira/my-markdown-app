@@ -231,6 +231,7 @@ const codeBlockLanguages = [
 	{ value: "jsx", label: "JSX" },
 	{ value: "tsx", label: "TSX" },
 	{ value: "json", label: "JSON" },
+	{ value: "yaml", label: "YAML" },
 	{ value: "css", label: "CSS" },
 	{ value: "html", label: "HTML" },
 	{ value: "md", label: "Markdown" },
